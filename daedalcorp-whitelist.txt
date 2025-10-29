@@ -1,0 +1,122 @@
+# Corporate Network Whitelist for Pi-hole
+# Allows Zoho Mail, Zoho WorkDrive, Claude, ChatGPT, and Google Gemini
+# Last updated: 2025-10-29
+
+# ===========================
+# ZOHO SERVICES
+# ===========================
+
+# Zoho Mail
+mail.zoho.com
+mail.zoho.eu
+mail.zoho.in
+mail.zoho.com.au
+mail.zoho.jp
+zoho.com
+zohomail.com
+zohomail.eu
+
+# Zoho WorkDrive
+workdrive.zoho.com
+workdrive.zoho.eu
+workdrive.zoho.in
+workdrive.zoho.com.au
+workdrive.zoho.jp
+
+# Zoho Core Domains (required for authentication and services)
+accounts.zoho.com
+accounts.zoho.eu
+accounts.zoho.in
+accounts.zoho.com.au
+accounts.zoho.jp
+zohostatic.com
+zohocdn.com
+
+# ===========================
+# CLAUDE (ANTHROPIC)
+# ===========================
+
+# Claude web interface
+claude.ai
+www.claude.ai
+
+# Anthropic API and services
+api.anthropic.com
+anthropic.com
+www.anthropic.com
+
+# Claude CDN and assets
+cdn.anthropic.com
+
+# ===========================
+# CHATGPT (OPENAI)
+# ===========================
+
+# ChatGPT web interface
+chat.openai.com
+chatgpt.com
+www.chatgpt.com
+
+# OpenAI main domain
+openai.com
+www.openai.com
+
+# OpenAI API
+api.openai.com
+
+# OpenAI CDN and assets
+cdn.openai.com
+oaiusercontent.com
+oaistatic.com
+
+# OpenAI authentication
+auth0.openai.com
+
+# ===========================
+# GOOGLE GEMINI
+# ===========================
+
+# Gemini web interface
+gemini.google.com
+aistudio.google.com
+
+# Google AI API
+generativelanguage.googleapis.com
+ai.google.dev
+
+# Required Google domains for Gemini
+accounts.google.com
+googleapis.com
+gstatic.com
+googleusercontent.com
+
+# Google authentication (needed for Gemini access)
+www.google.com
+ssl.gstatic.com
+fonts.googleapis.com
+fonts.gstatic.com
+
+# ===========================
+# SLACK
+# ===========================
+
+# Slack web and desktop app
+slack.com
+www.slack.com
+app.slack.com
+
+# Slack API and services
+api.slack.com
+hooks.slack.com
+slack-redir.net
+
+# Slack file storage and CDN
+files.slack.com
+slack-files.com
+slack-imgs.com
+slack-edge.com
+a.slack-edge.com
+
+# Slack authentication and assets
+slack-core.com
+slackb.com

@@ -1,0 +1,227 @@
+# Corporate Network Blocklist for Pi-hole
+# Blocks file sharing services and webmail platforms
+# Last updated: 2025-10-29
+
+# ===========================
+# WEBMAIL PLATFORMS
+# ===========================
+
+# Gmail
+mail.google.com
+gmail.com
+googlemail.com
+inbox.google.com
+
+# Outlook/Hotmail
+outlook.live.com
+outlook.office365.com
+outlook.office.com
+hotmail.com
+live.com
+outlook.com
+
+# Yahoo Mail
+mail.yahoo.com
+yahoo.com
+ymail.com
+rocketmail.com
+
+# ProtonMail
+protonmail.com
+proton.me
+mail.proton.me
+
+# iCloud Mail
+icloud.com
+mail.me.com
+
+# AOL Mail
+mail.aol.com
+aol.com
+
+# Mail.com
+mail.com
+
+# GMX
+gmx.com
+gmx.net
+
+# Tutanota
+tutanota.com
+tuta.com
+
+# Mailfence
+mailfence.com
+
+# Fastmail
+fastmail.com
+
+# Yandex Mail
+mail.yandex.com
+yandex.com
+
+# Mailinator (temporary mail)
+mailinator.com
+
+# Guerrilla Mail
+guerrillamail.com
+
+# 10 Minute Mail
+10minutemail.com
+10minutemail.net
+
+# ===========================
+# FILE SHARING SERVICES
+# ===========================
+
+# Dropbox
+dropbox.com
+www.dropbox.com
+dl.dropboxusercontent.com
+dropboxusercontent.com
+
+# Google Drive
+drive.google.com
+docs.google.com
+
+# OneDrive
+onedrive.live.com
+onedrive.com
+1drv.ms
+
+# Box
+box.com
+app.box.com
+
+# iCloud Drive
+icloud.com
+
+# WeTransfer
+wetransfer.com
+
+# MediaFire
+mediafire.com
+www.mediafire.com
+
+# Mega
+mega.nz
+mega.io
+
+# pCloud
+pcloud.com
+
+# Sync.com
+sync.com
+
+# Tresorit
+tresorit.com
+
+# SpiderOak
+spideroak.com
+
+# Nextcloud (public instances)
+nextcloud.com
+
+# FileZilla (cloud)
+filezilla-project.org
+
+# SendSpace
+sendspace.com
+
+# Zippyshare
+zippyshare.com
+
+# 4shared
+4shared.com
+
+# RapidShare
+rapidshare.com
+
+# Uploaded
+uploaded.net
+ul.to
+
+# File.io
+file.io
+
+# GoFile
+gofile.io
+
+# Anonfiles
+anonfiles.com
+
+# Catbox
+catbox.moe
+files.catbox.moe
+
+# Pixeldrain
+pixeldrain.com
+
+# Filebin
+filebin.net
+
+# Transfer.sh
+transfer.sh
+
+# SendAnywhere
+send-anywhere.com
+
+# Smash
+fromsmash.com
+
+# Filemail
+filemail.com
+
+# Hightail
+hightail.com
+
+# Droplr
+droplr.com
+
+# Uploadfiles
+uploadfiles.io
+
+# Telegram Web (file sharing)
+web.telegram.org
+
+# WhatsApp Web (file sharing)
+web.whatsapp.com
+
+# Discord (file sharing)
+cdn.discordapp.com
+media.discordapp.net
+
+# ===========================
+# PEER-TO-PEER FILE SHARING
+# ===========================
+
+# BitTorrent sites
+thepiratebay.org
+1337x.to
+rarbg.to
+torrentz2.eu
+kickasstorrents.to
+limetorrents.info
+eztv.re
+yts.mx
+
+# Usenet
+giganews.com
+newshosting.com
+easynews.com
+
+# ===========================
+# ADDITIONAL FILE HOSTS
+# ===========================
+
+# Temporary file sharing
+temp.sh
+tmpfiles.org
+0x0.st
+uguu.se
+tmp.ninja
+
+# Pastebin-style (often used for file sharing)
+pastebin.com
+paste.ee
+ghostbin.co
