@@ -1,185 +1,271 @@
 # Corporate Network Blocklist for Pi-hole
 # Blocks file sharing services and webmail platforms
 # Last updated: 2025-10-29
+#
+# NOTE: For maximum effectiveness, consider adding these wildcards as Regex rules in Pi-hole:
+# - (^|\.)yahoo\.com$
+# - (^|\.)gmail\.com$
+# - (^|\.)googlemail\.com$
+# - (^|\.)icloud\.com$
+# - (^|\.)protonmail\.com$
+# - (^|\.)proton\.me$
+# - (^|\.)aol\.com$
+# - (^|\.)yandex\.com$
 
 # ===========================
 # WEBMAIL PLATFORMS
 # ===========================
 
-# Gmail
+# Gmail (Safe to wildcard: *.gmail.com)
 mail.google.com
 gmail.com
+www.gmail.com
 googlemail.com
+www.googlemail.com
 inbox.google.com
 
-# Outlook/Hotmail
+# Outlook/Hotmail/Live (DO NOT wildcard *.microsoft.com or *.live.com - too broad)
 outlook.live.com
+www.outlook.live.com
 outlook.office365.com
 outlook.office.com
+www.outlook.office.com
 hotmail.com
+www.hotmail.com
 live.com
+www.live.com
 outlook.com
+www.outlook.com
+login.live.com
+account.live.com
 
-# Yahoo Mail
+# Yahoo Mail (Safe to wildcard: *.yahoo.com)
 mail.yahoo.com
 yahoo.com
+www.yahoo.com
+fr.yahoo.com
+uk.yahoo.com
+de.yahoo.com
+it.yahoo.com
+es.yahoo.com
+in.yahoo.com
+au.yahoo.com
+ca.yahoo.com
+sg.yahoo.com
+br.yahoo.com
+mx.yahoo.com
+ar.yahoo.com
 ymail.com
+www.ymail.com
 rocketmail.com
+www.rocketmail.com
 
-# ProtonMail
+# ProtonMail (Safe to wildcard: *.protonmail.com and *.proton.me)
 protonmail.com
+www.protonmail.com
 proton.me
+www.proton.me
 mail.proton.me
+account.proton.me
 
-# iCloud Mail
+# iCloud Mail (Safe to wildcard: *.icloud.com, but may break other Apple services)
 icloud.com
+www.icloud.com
 mail.me.com
+www.me.com
 
-# AOL Mail
+# AOL Mail (Safe to wildcard: *.aol.com)
 mail.aol.com
 aol.com
+www.aol.com
 
 # Mail.com
 mail.com
+www.mail.com
 
 # GMX
 gmx.com
+www.gmx.com
 gmx.net
+www.gmx.net
 
 # Tutanota
 tutanota.com
+www.tutanota.com
 tuta.com
+www.tuta.com
+mail.tutanota.com
 
 # Mailfence
 mailfence.com
+www.mailfence.com
 
 # Fastmail
 fastmail.com
+www.fastmail.com
 
-# Yandex Mail
+# Yandex Mail (Safe to wildcard: *.yandex.com)
 mail.yandex.com
 yandex.com
+www.yandex.com
 
 # Mailinator (temporary mail)
 mailinator.com
+www.mailinator.com
 
 # Guerrilla Mail
 guerrillamail.com
+www.guerrillamail.com
 
 # 10 Minute Mail
 10minutemail.com
+www.10minutemail.com
 10minutemail.net
+www.10minutemail.net
 
 # ===========================
 # FILE SHARING SERVICES
 # ===========================
 
-# Dropbox
+# Dropbox (Safe to wildcard: *.dropbox.com and *.dropboxusercontent.com)
 dropbox.com
 www.dropbox.com
 dl.dropboxusercontent.com
 dropboxusercontent.com
 
-# Google Drive
+# Google Drive (DO NOT wildcard *.google.com - too broad)
 drive.google.com
 docs.google.com
 
-# OneDrive
+# OneDrive (DO NOT wildcard *.live.com or *.microsoft.com - too broad)
 onedrive.live.com
+www.onedrive.live.com
 onedrive.com
+www.onedrive.com
 1drv.ms
 
-# Box
+# Box (Safe to wildcard: *.box.com)
 box.com
+www.box.com
 app.box.com
 
-# iCloud Drive
-icloud.com
+# iCloud Drive (already listed in webmail section)
+# icloud.com
+# www.icloud.com
 
-# WeTransfer
+# WeTransfer (Safe to wildcard: *.wetransfer.com)
 wetransfer.com
+www.wetransfer.com
 
-# MediaFire
+# MediaFire (Safe to wildcard: *.mediafire.com)
 mediafire.com
 www.mediafire.com
+download.mediafire.com
 
-# Mega
+# Mega (Safe to wildcard: *.mega.nz and *.mega.io)
 mega.nz
+www.mega.nz
 mega.io
+www.mega.io
 
-# pCloud
+# pCloud (Safe to wildcard: *.pcloud.com)
 pcloud.com
+www.pcloud.com
+my.pcloud.com
 
-# Sync.com
+# Sync.com (Safe to wildcard: *.sync.com)
 sync.com
+www.sync.com
 
-# Tresorit
+# Tresorit (Safe to wildcard: *.tresorit.com)
 tresorit.com
+www.tresorit.com
 
-# SpiderOak
+# SpiderOak (Safe to wildcard: *.spideroak.com)
 spideroak.com
+www.spideroak.com
 
 # Nextcloud (public instances)
 nextcloud.com
+www.nextcloud.com
 
 # FileZilla (cloud)
 filezilla-project.org
+www.filezilla-project.org
 
-# SendSpace
+# SendSpace (Safe to wildcard: *.sendspace.com)
 sendspace.com
+www.sendspace.com
 
-# Zippyshare
+# Zippyshare (Safe to wildcard: *.zippyshare.com)
 zippyshare.com
+www.zippyshare.com
 
-# 4shared
+# 4shared (Safe to wildcard: *.4shared.com)
 4shared.com
+www.4shared.com
 
-# RapidShare
+# RapidShare (Safe to wildcard: *.rapidshare.com)
 rapidshare.com
+www.rapidshare.com
 
-# Uploaded
+# Uploaded (Safe to wildcard: *.uploaded.net)
 uploaded.net
+www.uploaded.net
 ul.to
 
 # File.io
 file.io
+www.file.io
 
-# GoFile
+# GoFile (Safe to wildcard: *.gofile.io)
 gofile.io
+www.gofile.io
 
-# Anonfiles
+# Anonfiles (Safe to wildcard: *.anonfiles.com)
 anonfiles.com
+www.anonfiles.com
 
-# Catbox
+# Catbox (Safe to wildcard: *.catbox.moe)
 catbox.moe
+www.catbox.moe
 files.catbox.moe
 
-# Pixeldrain
+# Pixeldrain (Safe to wildcard: *.pixeldrain.com)
 pixeldrain.com
+www.pixeldrain.com
 
-# Filebin
+# Filebin (Safe to wildcard: *.filebin.net)
 filebin.net
+www.filebin.net
 
 # Transfer.sh
 transfer.sh
+www.transfer.sh
 
-# SendAnywhere
+# SendAnywhere (Safe to wildcard: *.send-anywhere.com)
 send-anywhere.com
+www.send-anywhere.com
 
-# Smash
+# Smash (Safe to wildcard: *.fromsmash.com)
 fromsmash.com
+www.fromsmash.com
 
-# Filemail
+# Filemail (Safe to wildcard: *.filemail.com)
 filemail.com
+www.filemail.com
 
-# Hightail
+# Hightail (Safe to wildcard: *.hightail.com)
 hightail.com
+www.hightail.com
 
-# Droplr
+# Droplr (Safe to wildcard: *.droplr.com)
 droplr.com
+www.droplr.com
 
-# Uploadfiles
+# Uploadfiles (Safe to wildcard: *.uploadfiles.io)
 uploadfiles.io
+www.uploadfiles.io
 
 # Telegram Web (file sharing)
 web.telegram.org
@@ -187,7 +273,7 @@ web.telegram.org
 # WhatsApp Web (file sharing)
 web.whatsapp.com
 
-# Discord (file sharing)
+# Discord (file sharing - DO NOT wildcard *.discordapp.com or *.discord.com - too broad)
 cdn.discordapp.com
 media.discordapp.net
 
@@ -195,20 +281,31 @@ media.discordapp.net
 # PEER-TO-PEER FILE SHARING
 # ===========================
 
-# BitTorrent sites
+# BitTorrent sites (Safe to wildcard each domain individually)
 thepiratebay.org
+www.thepiratebay.org
 1337x.to
+www.1337x.to
 rarbg.to
+www.rarbg.to
 torrentz2.eu
+www.torrentz2.eu
 kickasstorrents.to
+www.kickasstorrents.to
 limetorrents.info
+www.limetorrents.info
 eztv.re
+www.eztv.re
 yts.mx
+www.yts.mx
 
-# Usenet
+# Usenet (Safe to wildcard each domain individually)
 giganews.com
+www.giganews.com
 newshosting.com
+www.newshosting.com
 easynews.com
+www.easynews.com
 
 # ===========================
 # ADDITIONAL FILE HOSTS
@@ -216,12 +313,19 @@ easynews.com
 
 # Temporary file sharing
 temp.sh
+www.temp.sh
 tmpfiles.org
+www.tmpfiles.org
 0x0.st
 uguu.se
+www.uguu.se
 tmp.ninja
+www.tmp.ninja
 
 # Pastebin-style (often used for file sharing)
 pastebin.com
+www.pastebin.com
 paste.ee
+www.paste.ee
 ghostbin.co
+www.ghostbin.co

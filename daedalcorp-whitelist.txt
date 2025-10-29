@@ -1,20 +1,26 @@
 # Corporate Network Whitelist for Pi-hole
 # Allows Zoho Mail, Zoho WorkDrive, Claude, ChatGPT, and Google Gemini
 # Last updated: 2025-10-29
+#
+# NOTE: These domains should be added to Pi-hole's whitelist to ensure proper functionality
+# even if they appear in other blocklists.
 
 # ===========================
 # ZOHO SERVICES
 # ===========================
 
-# Zoho Mail
+# Zoho Mail (Consider wildcard: (^|\.)zoho\.com$ and regional variants)
 mail.zoho.com
 mail.zoho.eu
 mail.zoho.in
 mail.zoho.com.au
 mail.zoho.jp
 zoho.com
+www.zoho.com
 zohomail.com
+www.zohomail.com
 zohomail.eu
+www.zohomail.eu
 
 # Zoho WorkDrive
 workdrive.zoho.com
@@ -30,13 +36,14 @@ accounts.zoho.in
 accounts.zoho.com.au
 accounts.zoho.jp
 zohostatic.com
+www.zohostatic.com
 zohocdn.com
 
 # ===========================
 # CLAUDE (ANTHROPIC)
 # ===========================
 
-# Claude web interface
+# Claude web interface (Safe to wildcard: (^|\.)claude\.ai$ and (^|\.)anthropic\.com$)
 claude.ai
 www.claude.ai
 
@@ -52,7 +59,7 @@ cdn.anthropic.com
 # CHATGPT (OPENAI)
 # ===========================
 
-# ChatGPT web interface
+# ChatGPT web interface (Safe to wildcard: (^|\.)chatgpt\.com$ and (^|\.)openai\.com$)
 chat.openai.com
 chatgpt.com
 www.chatgpt.com
@@ -67,7 +74,9 @@ api.openai.com
 # OpenAI CDN and assets
 cdn.openai.com
 oaiusercontent.com
+www.oaiusercontent.com
 oaistatic.com
+www.oaistatic.com
 
 # OpenAI authentication
 auth0.openai.com
@@ -76,15 +85,16 @@ auth0.openai.com
 # GOOGLE GEMINI
 # ===========================
 
-# Gemini web interface
+# Gemini web interface (DO NOT wildcard *.google.com - too broad, breaks blocking)
 gemini.google.com
 aistudio.google.com
 
 # Google AI API
 generativelanguage.googleapis.com
 ai.google.dev
+www.ai.google.dev
 
-# Required Google domains for Gemini
+# Required Google domains for Gemini (SPECIFIC domains only, NO wildcards)
 accounts.google.com
 googleapis.com
 gstatic.com
@@ -100,7 +110,7 @@ fonts.gstatic.com
 # SLACK
 # ===========================
 
-# Slack web and desktop app
+# Slack web and desktop app (Safe to wildcard: (^|\.)slack\.com$)
 slack.com
 www.slack.com
 app.slack.com
@@ -109,10 +119,12 @@ app.slack.com
 api.slack.com
 hooks.slack.com
 slack-redir.net
+www.slack-redir.net
 
 # Slack file storage and CDN
 files.slack.com
 slack-files.com
+www.slack-files.com
 slack-imgs.com
 slack-edge.com
 a.slack-edge.com
